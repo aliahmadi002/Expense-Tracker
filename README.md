@@ -16,8 +16,11 @@ A simple and user-friendly desktop application built with python and Tkinter to 
 
 ## How to Run
 1. Clone this reposetory:
-   `git clone https://github.come/YOUR_USERNAME/Expense-Tracker.git`
+   `git clone https://github.come/aliahmadi002/Expense-Tracker.git`
 2. Navigate to the folder:
    `cd Expense-Tracker`
 3. Run the app:
    `python expensetracker.py`
+
+## author
+- [ali ahmadi](https://github.com//aliahmadi002)
